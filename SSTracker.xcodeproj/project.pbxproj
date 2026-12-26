@@ -1,0 +1,756 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		96EB66B930DAA17E005E5660 /* SSTrackerWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 96EB66B030DAA17E005E5660 /* SSTrackerWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		96EB668230DAA17E005E5660 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 96EB666C30DAA17D005E5660 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 96EB667330DAA17D005E5660;
+			remoteInfo = SSTracker;
+		};
+		96EB668C30DAA17E005E5660 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 96EB666C30DAA17D005E5660 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 96EB667330DAA17D005E5660;
+			remoteInfo = SSTracker;
+		};
+		96EB66C030DAA17E005E5660 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 96EB666C30DAA17D005E5660 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 96EB66B730DAA17E005E5660;
+			remoteInfo = SSTrackerWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		96EB66B830DAA17E005E5660 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				96EB66B930DAA17E005E5660 /* SSTrackerWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		96EB667430DAA17D005E5660 /* SSTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SSTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		96EB668130DAA17E005E5660 /* SSTrackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SSTrackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		96EB668B30DAA17E005E5660 /* SSTrackerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SSTrackerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		96EB66B030DAA17E005E5660 /* SSTrackerWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SSTrackerWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		96EB66B230DAA17E005E5660 /* Exceptions for "SSTrackerWidget" folder in "SSTrackerWidget" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 96EB66B730DAA17E005E5660 /* SSTrackerWidget */;
+		};
+		96EB66B330DAA17E005E5660 /* Exceptions for "SSTrackerWidget" folder in "SSTrackerTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				InstallExpiry.swift,
+			);
+			target = 96EB668030DAA17E005E5660 /* SSTrackerTests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		96EB667630DAA17D005E5660 /* SSTracker */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SSTracker;
+			sourceTree = "<group>";
+		};
+		96EB668430DAA17E005E5660 /* SSTrackerTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SSTrackerTests;
+			sourceTree = "<group>";
+		};
+		96EB668E30DAA17E005E5660 /* SSTrackerUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SSTrackerUITests;
+			sourceTree = "<group>";
+		};
+		96EB66B130DAA17E005E5660 /* SSTrackerWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				96EB66B230DAA17E005E5660 /* Exceptions for "SSTrackerWidget" folder in "SSTrackerWidget" target */,
+				96EB66B330DAA17E005E5660 /* Exceptions for "SSTrackerWidget" folder in "SSTrackerTests" target */,
+			);
+			path = SSTrackerWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		96EB667130DAA17D005E5660 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96EB667E30DAA17E005E5660 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96EB668830DAA17E005E5660 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96EB66B530DAA17E005E5660 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		96EB666B30DAA17D005E5660 = {
+			isa = PBXGroup;
+			children = (
+				96EB667630DAA17D005E5660 /* SSTracker */,
+				96EB668430DAA17E005E5660 /* SSTrackerTests */,
+				96EB668E30DAA17E005E5660 /* SSTrackerUITests */,
+				96EB66B130DAA17E005E5660 /* SSTrackerWidget */,
+				96EB667530DAA17D005E5660 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		96EB667530DAA17D005E5660 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				96EB667430DAA17D005E5660 /* SSTracker.app */,
+				96EB668130DAA17E005E5660 /* SSTrackerTests.xctest */,
+				96EB668B30DAA17E005E5660 /* SSTrackerUITests.xctest */,
+				96EB66B030DAA17E005E5660 /* SSTrackerWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		96EB667330DAA17D005E5660 /* SSTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 96EB669530DAA17E005E5660 /* Build configuration list for PBXNativeTarget "SSTracker" */;
+			buildPhases = (
+				96EB667030DAA17D005E5660 /* Sources */,
+				96EB667130DAA17D005E5660 /* Frameworks */,
+				96EB667230DAA17D005E5660 /* Resources */,
+				96EB66B830DAA17E005E5660 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				96EB66C130DAA17E005E5660 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				96EB667630DAA17D005E5660 /* SSTracker */,
+			);
+			name = SSTracker;
+			packageProductDependencies = (
+			);
+			productName = SSTracker;
+			productReference = 96EB667430DAA17D005E5660 /* SSTracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+		96EB668030DAA17E005E5660 /* SSTrackerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 96EB669830DAA17E005E5660 /* Build configuration list for PBXNativeTarget "SSTrackerTests" */;
+			buildPhases = (
+				96EB667D30DAA17E005E5660 /* Sources */,
+				96EB667E30DAA17E005E5660 /* Frameworks */,
+				96EB667F30DAA17E005E5660 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				96EB668330DAA17E005E5660 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				96EB668430DAA17E005E5660 /* SSTrackerTests */,
+			);
+			name = SSTrackerTests;
+			packageProductDependencies = (
+			);
+			productName = SSTrackerTests;
+			productReference = 96EB668130DAA17E005E5660 /* SSTrackerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		96EB668A30DAA17E005E5660 /* SSTrackerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 96EB669B30DAA17E005E5660 /* Build configuration list for PBXNativeTarget "SSTrackerUITests" */;
+			buildPhases = (
+				96EB668730DAA17E005E5660 /* Sources */,
+				96EB668830DAA17E005E5660 /* Frameworks */,
+				96EB668930DAA17E005E5660 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				96EB668D30DAA17E005E5660 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				96EB668E30DAA17E005E5660 /* SSTrackerUITests */,
+			);
+			name = SSTrackerUITests;
+			packageProductDependencies = (
+			);
+			productName = SSTrackerUITests;
+			productReference = 96EB668B30DAA17E005E5660 /* SSTrackerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		96EB66B730DAA17E005E5660 /* SSTrackerWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 96EB66C230DAA17E005E5660 /* Build configuration list for PBXNativeTarget "SSTrackerWidget" */;
+			buildPhases = (
+				96EB66B430DAA17E005E5660 /* Sources */,
+				96EB66B530DAA17E005E5660 /* Frameworks */,
+				96EB66B630DAA17E005E5660 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				96EB66B130DAA17E005E5660 /* SSTrackerWidget */,
+			);
+			name = SSTrackerWidget;
+			packageProductDependencies = (
+			);
+			productName = SSTrackerWidget;
+			productReference = 96EB66B030DAA17E005E5660 /* SSTrackerWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		96EB666C30DAA17D005E5660 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2660;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					96EB667330DAA17D005E5660 = {
+						CreatedOnToolsVersion = 26.6;
+					};
+					96EB66B730DAA17E005E5660 = {
+						CreatedOnToolsVersion = 26.6;
+					};
+					96EB668030DAA17E005E5660 = {
+						CreatedOnToolsVersion = 26.6;
+						TestTargetID = 96EB667330DAA17D005E5660;
+					};
+					96EB668A30DAA17E005E5660 = {
+						CreatedOnToolsVersion = 26.6;
+						TestTargetID = 96EB667330DAA17D005E5660;
+					};
+				};
+			};
+			buildConfigurationList = 96EB666F30DAA17D005E5660 /* Build configuration list for PBXProject "SSTracker" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 96EB666B30DAA17D005E5660;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 96EB667530DAA17D005E5660 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				96EB667330DAA17D005E5660 /* SSTracker */,
+				96EB668030DAA17E005E5660 /* SSTrackerTests */,
+				96EB668A30DAA17E005E5660 /* SSTrackerUITests */,
+				96EB66B730DAA17E005E5660 /* SSTrackerWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		96EB667230DAA17D005E5660 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96EB667F30DAA17E005E5660 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96EB668930DAA17E005E5660 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96EB66B630DAA17E005E5660 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		96EB667030DAA17D005E5660 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96EB667D30DAA17E005E5660 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96EB668730DAA17E005E5660 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96EB66B430DAA17E005E5660 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		96EB668330DAA17E005E5660 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 96EB667330DAA17D005E5660 /* SSTracker */;
+			targetProxy = 96EB668230DAA17E005E5660 /* PBXContainerItemProxy */;
+		};
+		96EB668D30DAA17E005E5660 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 96EB667330DAA17D005E5660 /* SSTracker */;
+			targetProxy = 96EB668C30DAA17E005E5660 /* PBXContainerItemProxy */;
+		};
+		96EB66C130DAA17E005E5660 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 96EB66B730DAA17E005E5660 /* SSTrackerWidget */;
+			targetProxy = 96EB66C030DAA17E005E5660 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		96EB669330DAA17E005E5660 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 4B2UGH94B5;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		96EB669430DAA17E005E5660 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 4B2UGH94B5;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		96EB669630DAA17E005E5660 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4B2UGH94B5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "SSTracker uses your location to alert you when you get close to your destination.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.personal.SSTracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		96EB669730DAA17E005E5660 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4B2UGH94B5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "SSTracker uses your location to alert you when you get close to your destination.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.personal.SSTracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		96EB669930DAA17E005E5660 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4B2UGH94B5;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.personal.SSTrackerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SSTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SSTracker";
+			};
+			name = Debug;
+		};
+		96EB669A30DAA17E005E5660 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4B2UGH94B5;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.personal.SSTrackerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SSTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SSTracker";
+			};
+			name = Release;
+		};
+		96EB669C30DAA17E005E5660 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4B2UGH94B5;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.personal.SSTrackerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SSTracker;
+			};
+			name = Debug;
+		};
+		96EB669D30DAA17E005E5660 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4B2UGH94B5;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.personal.SSTrackerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SSTracker;
+			};
+			name = Release;
+		};
+		96EB66C330DAA17E005E5660 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4B2UGH94B5;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SSTrackerWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = SSTracker;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.personal.SSTracker.SSTrackerWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		96EB66C430DAA17E005E5660 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4B2UGH94B5;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SSTrackerWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = SSTracker;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.personal.SSTracker.SSTrackerWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		96EB666F30DAA17D005E5660 /* Build configuration list for PBXProject "SSTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				96EB669330DAA17E005E5660 /* Debug */,
+				96EB669430DAA17E005E5660 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		96EB669530DAA17E005E5660 /* Build configuration list for PBXNativeTarget "SSTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				96EB669630DAA17E005E5660 /* Debug */,
+				96EB669730DAA17E005E5660 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		96EB669830DAA17E005E5660 /* Build configuration list for PBXNativeTarget "SSTrackerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				96EB669930DAA17E005E5660 /* Debug */,
+				96EB669A30DAA17E005E5660 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		96EB669B30DAA17E005E5660 /* Build configuration list for PBXNativeTarget "SSTrackerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				96EB669C30DAA17E005E5660 /* Debug */,
+				96EB669D30DAA17E005E5660 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		96EB66C230DAA17E005E5660 /* Build configuration list for PBXNativeTarget "SSTrackerWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				96EB66C330DAA17E005E5660 /* Debug */,
+				96EB66C430DAA17E005E5660 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 96EB666C30DAA17D005E5660 /* Project object */;
+}
