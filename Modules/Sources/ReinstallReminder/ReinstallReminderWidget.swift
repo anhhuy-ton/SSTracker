@@ -1,3 +1,5 @@
+import AppTheme
+import AtlasDesign
 import SwiftUI
 import WidgetKit
 
@@ -36,6 +38,7 @@ extension InstallExpiryEntry {
 
 struct InstallExpiryView: View {
     @Environment(\.widgetFamily) private var family
+    @Environment(\.adColors) private var colors
     let entry: InstallExpiryEntry
 
     var body: some View {
@@ -45,17 +48,15 @@ struct InstallExpiryView: View {
     private var small: some View {
         VStack(alignment: .leading, spacing: 2) {
             Label("Reinstall", systemImage: "arrow.down.app.fill")
-                .font(.subheadline.weight(.semibold))
-                .foregroundStyle(.secondary)
+                .adTextStyle(.subheadline, weight: .semibold)
+                .adForeground(\.secondaryLabel)
             Spacer(minLength: 0)
             Text(headline)
                 .font(.system(size: 52, weight: .bold, design: .rounded))
                 .foregroundStyle(tint)
                 .lineLimit(1)
                 .minimumScaleFactor(0.5)
-            Text(caption)
-                .font(.footnote)
-                .foregroundStyle(.secondary)
+            ADText(verbatim: caption, style: .footnote, color: \.secondaryLabel)
                 .lineLimit(2)
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
@@ -67,8 +68,8 @@ struct InstallExpiryView: View {
             AccessoryWidgetBackground()
             VStack(spacing: 0) {
                 if let days = entry.daysLeft {
-                    Text(days, format: .number).font(.title2.bold())
-                    Text(days == 1 ? "day" : "days").font(.caption2)
+                    Text(days, format: .number).adTextStyle(.title2)
+                    Text(days == 1 ? "day" : "days").adTextStyle(.caption2)
                 } else {
                     Image(systemName: entry.expiry == nil ? "infinity" : "arrow.down.app.fill").font(.title2)
                 }
@@ -93,18 +94,22 @@ struct InstallExpiryView: View {
     }
 
     private var tint: Color {
-        guard entry.expiry != nil else { return .secondary }
-        guard let days = entry.daysLeft, days > 0 else { return .red }
-        return days <= 2 ? .orange : .primary
+        guard entry.expiry != nil else { return colors.secondaryLabel }
+        guard let days = entry.daysLeft, days > 0 else { return colors.destructive }
+        return days <= 2 ? colors.warning : colors.label
     }
 }
 
-@main
-struct InstallExpiryWidget: Widget {
-    var body: some WidgetConfiguration {
+public struct ReinstallReminderWidget: Widget {
+    public init() {}
+
+    public var body: some WidgetConfiguration {
         StaticConfiguration(kind: "InstallExpiry", provider: InstallExpiryProvider()) { entry in
             InstallExpiryView(entry: entry)
-                .containerBackground(.background, for: .widget)
+                .appTheme()
+                .containerBackground(.black, for: .widget)
+                // Midnight is always dark, whatever the Home Screen is set to.
+                .environment(\.colorScheme, .dark)
         }
         .configurationDisplayName("Reinstall Reminder")
         .description("Days left before SSTracker has to be installed again.")

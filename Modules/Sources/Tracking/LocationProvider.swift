@@ -3,14 +3,14 @@ import Observation
 
 /// Location permission, plus the live position used for the on-screen distance.
 @Observable
-final class LocationProvider: NSObject, CLLocationManagerDelegate {
-    private(set) var status: CLAuthorizationStatus
-    private(set) var isPrecise: Bool
-    private(set) var location: CLLocation?
+public final class LocationProvider: NSObject, CLLocationManagerDelegate {
+    public private(set) var status: CLAuthorizationStatus
+    public private(set) var isPrecise: Bool
+    public private(set) var location: CLLocation?
 
     @ObservationIgnored private let manager = CLLocationManager()
 
-    override init() {
+    public override init() {
         status = manager.authorizationStatus
         isPrecise = manager.accuracyAuthorization == .fullAccuracy
         super.init()
@@ -19,31 +19,31 @@ final class LocationProvider: NSObject, CLLocationManagerDelegate {
         manager.distanceFilter = 10
     }
 
-    var isAllowed: Bool { status == .authorizedWhenInUse || status == .authorizedAlways }
+    public var isAllowed: Bool { status == .authorizedWhenInUse || status == .authorizedAlways }
 
-    func requestPermission() {
+    public func requestPermission() {
         if status == .notDetermined { manager.requestWhenInUseAuthorization() }
     }
 
-    func start() {
+    public func start() {
         if isAllowed { manager.startUpdatingLocation() }
     }
 
-    func stop() {
+    public func stop() {
         manager.stopUpdatingLocation()
     }
 
-    func locationManagerDidChangeAuthorization(_ manager: CLLocationManager) {
+    public func locationManagerDidChangeAuthorization(_ manager: CLLocationManager) {
         status = manager.authorizationStatus
         isPrecise = manager.accuracyAuthorization == .fullAccuracy
         if isAllowed { start() } else { location = nil }
     }
 
-    func locationManager(_ manager: CLLocationManager, didUpdateLocations locations: [CLLocation]) {
+    public func locationManager(_ manager: CLLocationManager, didUpdateLocations locations: [CLLocation]) {
         location = locations.last
     }
 
-    func locationManager(_ manager: CLLocationManager, didFailWithError error: Error) {
+    public func locationManager(_ manager: CLLocationManager, didFailWithError error: Error) {
         // Usually a temporary loss of signal; updates resume by themselves.
     }
 }

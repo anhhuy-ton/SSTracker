@@ -1,5 +1,6 @@
 import Foundation
 import Testing
+@testable import ReinstallReminder
 
 struct InstallExpiryTests {
     private let calendar: Calendar = {

@@ -3,13 +3,13 @@ import Foundation
 import Observation
 
 @Observable
-final class TrackerModel {
+public final class TrackerModel {
     /// iOS monitors at most 20 regions per app, so only this many alerts can be on at once.
     static let maxActiveAlerts = 20
 
-    private(set) var destinations: [Destination]
-    private(set) var notificationsAllowed = true
-    var errorMessage: String?
+    public private(set) var destinations: [Destination]
+    public private(set) var notificationsAllowed = true
+    public var errorMessage: String?
 
     @ObservationIgnored private let alerts: any ProximityAlertScheduling
     @ObservationIgnored private let defaults: UserDefaults
@@ -17,7 +17,11 @@ final class TrackerModel {
     /// Where the app kept its only place before it supported several.
     private static let legacyStorageKey = "destination"
 
-    init(alerts: any ProximityAlertScheduling = ProximityAlerts(), defaults: UserDefaults = .standard) {
+    public convenience init() {
+        self.init(alerts: ProximityAlerts(), defaults: .standard)
+    }
+
+    init(alerts: any ProximityAlertScheduling, defaults: UserDefaults) {
         self.alerts = alerts
         self.defaults = defaults
         destinations = defaults.data(forKey: Self.storageKey)
@@ -25,12 +29,12 @@ final class TrackerModel {
         migrateSingleDestination()
     }
 
-    func destination(id: Destination.ID?) -> Destination? {
+    public func destination(id: Destination.ID?) -> Destination? {
         destinations.first { $0.id == id }
     }
 
     /// Adds a new place, or updates the saved one with the same ID.
-    func save(_ destination: Destination, locationAllowed: Bool) async {
+    public func save(_ destination: Destination, locationAllowed: Bool) async {
         var destination = destination
         if destination.isOn && !hasRoom(for: destination.id) {
             destination.isOn = false
@@ -54,7 +58,7 @@ final class TrackerModel {
         await refresh(locationAllowed: locationAllowed)
     }
 
-    func setOn(_ isOn: Bool, for id: Destination.ID, locationAllowed: Bool) async {
+    public func setOn(_ isOn: Bool, for id: Destination.ID, locationAllowed: Bool) async {
         guard let index = destinations.firstIndex(where: { $0.id == id }) else { return }
         guard !isOn || hasRoom(for: id) else {
             errorMessage = Self.limitMessage
@@ -66,14 +70,14 @@ final class TrackerModel {
     }
 
     /// Moves a place right away. Call `refresh` afterwards to alert at the new position.
-    func move(_ id: Destination.ID, to coordinate: CLLocationCoordinate2D) {
+    public func move(_ id: Destination.ID, to coordinate: CLLocationCoordinate2D) {
         guard let index = destinations.firstIndex(where: { $0.id == id }) else { return }
         destinations[index].coordinate = coordinate
         store()
         alerts.cancel([id])
     }
 
-    func remove(_ id: Destination.ID) {
+    public func remove(_ id: Destination.ID) {
         destinations.removeAll { $0.id == id }
         store()
         alerts.cancel([id])
@@ -81,7 +85,7 @@ final class TrackerModel {
 
     /// Makes the system's geofences match the saved destinations and current permissions.
     /// Alerts that are already scheduled are left alone so their enter/exit state is kept.
-    func refresh(locationAllowed: Bool) async {
+    public func refresh(locationAllowed: Bool) async {
         notificationsAllowed = await alerts.isAllowed()
         let scheduled = await alerts.scheduledIDs()
 

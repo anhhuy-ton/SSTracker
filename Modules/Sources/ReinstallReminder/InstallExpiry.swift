@@ -5,10 +5,12 @@ enum InstallExpiry {
     /// The earliest expiry of the widget's and the app's provisioning profiles.
     /// Nil where there is no profile, such as in the simulator.
     static func current() -> Date? {
-        let widget = Bundle.main.bundleURL
-        // SSTracker.app/PlugIns/SSTrackerWidget.appex
-        let app = widget.deletingLastPathComponent().deletingLastPathComponent()
-        return [widget, app]
+        // The widget runs from SSTracker.app/PlugIns/SSTrackerWidget.appex.
+        let running = Bundle.main.bundleURL
+        let app = running.pathExtension == "appex"
+            ? running.deletingLastPathComponent().deletingLastPathComponent()
+            : running
+        return [app, app.appending(path: "PlugIns/SSTrackerWidget.appex")]
             .compactMap { try? Data(contentsOf: $0.appending(path: "embedded.mobileprovision")) }
             .compactMap(expirationDate(inProfile:))
             .min()

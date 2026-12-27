@@ -8,6 +8,12 @@
 
 /* Begin PBXBuildFile section */
 		96EB66B930DAA17E005E5660 /* SSTrackerWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 96EB66B030DAA17E005E5660 /* SSTrackerWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		96EB66D630DAA17E005E5660 /* AppTheme in Frameworks */ = {isa = PBXBuildFile; productRef = 96EB66D130DAA17E005E5660 /* AppTheme */; };
+		96EB66D730DAA17E005E5660 /* PlacesMap in Frameworks */ = {isa = PBXBuildFile; productRef = 96EB66D230DAA17E005E5660 /* PlacesMap */; };
+		96EB66D830DAA17E005E5660 /* Tracking in Frameworks */ = {isa = PBXBuildFile; productRef = 96EB66D330DAA17E005E5660 /* Tracking */; };
+		96EB66D930DAA17E005E5660 /* ReinstallReminder in Frameworks */ = {isa = PBXBuildFile; productRef = 96EB66D430DAA17E005E5660 /* ReinstallReminder */; };
+		96EB66DA30DAA17E005E5660 /* ReinstallReminder in Frameworks */ = {isa = PBXBuildFile; productRef = 96EB66D530DAA17E005E5660 /* ReinstallReminder */; };
+		96EB66DC30DAA17E005E5660 /* AppSettings in Frameworks */ = {isa = PBXBuildFile; productRef = 96EB66DB30DAA17E005E5660 /* AppSettings */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -63,13 +69,6 @@
 			);
 			target = 96EB66B730DAA17E005E5660 /* SSTrackerWidget */;
 		};
-		96EB66B330DAA17E005E5660 /* Exceptions for "SSTrackerWidget" folder in "SSTrackerTests" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				InstallExpiry.swift,
-			);
-			target = 96EB668030DAA17E005E5660 /* SSTrackerTests */;
-		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -92,7 +91,6 @@
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
 				96EB66B230DAA17E005E5660 /* Exceptions for "SSTrackerWidget" folder in "SSTrackerWidget" target */,
-				96EB66B330DAA17E005E5660 /* Exceptions for "SSTrackerWidget" folder in "SSTrackerTests" target */,
 			);
 			path = SSTrackerWidget;
 			sourceTree = "<group>";
@@ -104,6 +102,11 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				96EB66DC30DAA17E005E5660 /* AppSettings in Frameworks */,
+				96EB66D630DAA17E005E5660 /* AppTheme in Frameworks */,
+				96EB66D730DAA17E005E5660 /* PlacesMap in Frameworks */,
+				96EB66D830DAA17E005E5660 /* Tracking in Frameworks */,
+				96EB66DA30DAA17E005E5660 /* ReinstallReminder in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -125,6 +128,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				96EB66D930DAA17E005E5660 /* ReinstallReminder in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -175,6 +179,11 @@
 			);
 			name = SSTracker;
 			packageProductDependencies = (
+				96EB66DB30DAA17E005E5660 /* AppSettings */,
+				96EB66D130DAA17E005E5660 /* AppTheme */,
+				96EB66D230DAA17E005E5660 /* PlacesMap */,
+				96EB66D330DAA17E005E5660 /* Tracking */,
+				96EB66D530DAA17E005E5660 /* ReinstallReminder */,
 			);
 			productName = SSTracker;
 			productReference = 96EB667430DAA17D005E5660 /* SSTracker.app */;
@@ -243,6 +252,7 @@
 			);
 			name = SSTrackerWidget;
 			packageProductDependencies = (
+				96EB66D430DAA17E005E5660 /* ReinstallReminder */,
 			);
 			productName = SSTrackerWidget;
 			productReference = 96EB66B030DAA17E005E5660 /* SSTrackerWidget.appex */;
@@ -283,6 +293,9 @@
 			);
 			mainGroup = 96EB666B30DAA17D005E5660;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				96EB66D030DAA17E005E5660 /* XCLocalSwiftPackageReference "Modules" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 96EB667530DAA17D005E5660 /* Products */;
 			projectDirPath = "";
@@ -514,6 +527,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -547,6 +561,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -751,6 +766,40 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		96EB66D030DAA17E005E5660 /* XCLocalSwiftPackageReference "Modules" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Modules;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		96EB66D130DAA17E005E5660 /* AppTheme */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AppTheme;
+		};
+		96EB66D230DAA17E005E5660 /* PlacesMap */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PlacesMap;
+		};
+		96EB66D330DAA17E005E5660 /* Tracking */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Tracking;
+		};
+		96EB66D430DAA17E005E5660 /* ReinstallReminder */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ReinstallReminder;
+		};
+		96EB66D530DAA17E005E5660 /* ReinstallReminder */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ReinstallReminder;
+		};
+		96EB66DB30DAA17E005E5660 /* AppSettings */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AppSettings;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 96EB666C30DAA17D005E5660 /* Project object */;
 }

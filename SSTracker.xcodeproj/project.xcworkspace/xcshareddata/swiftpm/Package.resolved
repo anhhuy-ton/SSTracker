@@ -1,0 +1,14 @@
+{
+  "originHash" : "f32c64d439c3cbd6d4b7a2c57c93556dd753a0b31e7de665e8ed3d096cd6777a",
+  "pins" : [
+    {
+      "identity" : "atlas-design",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/anhhuy-ton/atlas-design",
+      "state" : {
+        "revision" : "11da0d18a4ec46652919e0759485bc86654ba67b"
+      }
+    }
+  ],
+  "version" : 3
+}

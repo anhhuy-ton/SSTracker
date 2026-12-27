@@ -2,7 +2,7 @@
 
 An iOS app that notifies you when you get close to a place you've picked on the map.
 
-Built with SwiftUI and MapKit, with no third-party dependencies.
+Built with SwiftUI, MapKit and [Atlas Design](https://github.com/anhhuy-ton/atlas-design), in the black and purple of Xcode's Midnight theme.
 
 ## Features
 
@@ -12,6 +12,8 @@ Built with SwiftUI and MapKit, with no third-party dependencies.
 - **Save several places** and turn each alert on or off. Up to 20 can be on at once, which is the iOS limit.
 - **Move a place** by holding its pin and dragging it.
 - **See how far away you are** from each saved place while the app is open.
+- **Settings tab** with the date the app was installed, the date it expires and the days left.
+- **Daily expiry notification** at 7 pm with the days left before the installed build stops opening. Open the app once after each install to schedule it.
 - **Reinstall Reminder widget** for the Home Screen and Lock Screen, counting down the days until the installed build expires. This is useful with a free Apple ID, where apps stop opening after 7 days.
 
 ## Requirements
@@ -43,13 +45,17 @@ Places are stored on the device in `UserDefaults`. The app has no server or acco
 
 ## Project structure
 
+The app and widget targets only launch things. The code is in `Modules/`, a local Swift package with one module per part of the app. Screens follow MVVM: the view draws, its view model holds the state and decides what happens.
+
 | Path | Contents |
 | --- | --- |
-| `SSTracker/ContentView.swift` | The map, pins and bottom panel |
-| `SSTracker/TrackerModel.swift` | Saved places, kept in sync with their alerts |
-| `SSTracker/ProximityAlerts.swift` | Builds and schedules the notifications |
-| `SSTracker/LocationProvider.swift` | Location permission and live position |
-| `SSTrackerWidget/` | The Reinstall Reminder widget |
+| `SSTracker/`, `SSTrackerWidget/` | The app and widget entry points |
+| `Modules/Sources/PlacesMap/` | The map screen: `PlacesMapView`, `PlacesMapViewModel`, pins and panels |
+| `Modules/Sources/PlaceSearch/` | The search screen and its view model |
+| `Modules/Sources/AppSettings/` | The Settings tab and its view model |
+| `Modules/Sources/Tracking/` | Saved places, their alerts, and location. No UI |
+| `Modules/Sources/ReinstallReminder/` | The Reinstall Reminder widget and the daily expiry notification |
+| `Modules/Sources/AppTheme/` | The Midnight theme for Atlas Design |
 | `SSTrackerTests/`, `SSTrackerUITests/` | Unit and UI tests |
 | `Design/` | App icon artwork |
 

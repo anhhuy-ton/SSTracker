@@ -1,5 +1,4 @@
 import CoreLocation
-import NaturalLanguage
 import UserNotifications
 
 protocol ProximityAlertScheduling {
@@ -19,7 +18,7 @@ struct ProximityAlerts: ProximityAlertScheduling {
     private static let legacyRequestID = "destination-proximity"
 
     /// Raise this when the alert's text changes, so alerts scheduled by older versions are replaced.
-    private static let contentVersion = 2
+    private static let contentVersion = 3
     private static let contentVersionKey = "contentVersion"
 
     static func requestID(for id: Destination.ID) -> String { requestIDPrefix + id.uuidString }
@@ -72,9 +71,8 @@ struct ProximityAlerts: ProximityAlertScheduling {
         region.notifyOnExit = false
 
         let content = UNMutableNotificationContent()
-        let body = destination.message ?? "You're within about \(destination.radius.formattedDistance)."
-        content.title = title(for: destination.name, body: body)
-        content.body = body
+        content.title = "You're close to tracking destination"
+        content.body = destination.message ?? "You're within about \(destination.radius.formattedDistance)."
         content.sound = .default
         content.userInfo = [contentVersionKey: contentVersion]
 
@@ -84,29 +82,11 @@ struct ProximityAlerts: ProximityAlertScheduling {
             trigger: UNLocationNotificationTrigger(region: region, repeats: true)
         )
     }
-
-    /// A Vietnamese name makes the whole English alert look Vietnamese, and Siri won't announce
-    /// a language it can't read. Drop the name's accents when that is enough to make it English.
-    private static func title(for name: String, body: String) -> String {
-        let title = "You're close to \(name)"
-        guard language(of: title, body) == .vietnamese else { return title }
-        // "đ" is a letter of its own, so folding leaves it alone.
-        let plainName = name
-            .replacingOccurrences(of: "đ", with: "d")
-            .replacingOccurrences(of: "Đ", with: "D")
-            .folding(options: .diacriticInsensitive, locale: nil)
-        let plainTitle = "You're close to \(plainName)"
-        return language(of: plainTitle, body) == .english ? plainTitle : title
-    }
-
-    private static func language(of title: String, _ body: String) -> NLLanguage? {
-        NLLanguageRecognizer.dominantLanguage(for: "\(title)\n\(body)")
-    }
 }
 
 /// Without this, iOS hides the alert while the app is open.
-final class ForegroundAlertPresenter: NSObject, UNUserNotificationCenterDelegate {
-    nonisolated func userNotificationCenter(
+public final class ForegroundAlertPresenter: NSObject, UNUserNotificationCenterDelegate {
+    nonisolated public func userNotificationCenter(
         _ center: UNUserNotificationCenter,
         willPresent notification: UNNotification,
         withCompletionHandler completionHandler: @escaping (UNNotificationPresentationOptions) -> Void

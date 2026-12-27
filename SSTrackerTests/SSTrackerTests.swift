@@ -9,7 +9,7 @@ import CoreLocation
 import Foundation
 import Testing
 import UserNotifications
-@testable import SSTracker
+@testable import Tracking
 
 @MainActor
 struct SSTrackerTests {
@@ -43,16 +43,9 @@ struct SSTrackerTests {
         #expect(ProximityAlerts.makeRequest(for: custom).content.body == "Buy milk")
     }
 
-    @Test(arguments: [
-        ("Chợ Bến Thành", nil, "Cho Ben Thanh"),
-        ("123 Đường Nguyễn Huệ", "Buy milk on the way home", "123 Duong Nguyen Hue"),
-        ("Café de Flore", nil, "Café de Flore"),
-        ("Chợ Bến Thành", "Nhớ mua sữa và bánh mì cho cả nhà", "Chợ Bến Thành"),
-    ])
-    func vietnameseNamesLoseAccentsOnlyInEnglishAlerts(name: String, message: String?, shown: String) {
-        var place = Destination(name: name, coordinate: cafe.coordinate)
-        place.message = message
-        #expect(ProximityAlerts.makeRequest(for: place).content.title == "You're close to \(shown)")
+    @Test func alertTitleIsTheSameForEveryPlace() {
+        #expect(ProximityAlerts.makeRequest(for: cafe).content.title == "You're close to tracking destination")
+        #expect(ProximityAlerts.makeRequest(for: office).content.title == "You're close to tracking destination")
     }
 
     @Test func alertsWithOutdatedTextAreScheduledAgain() {
@@ -209,29 +202,4 @@ struct SSTrackerTests {
         await model.save(cafe, locationAllowed: true)
         #expect(alerts.scheduled.isEmpty)
     }
-}
-
-@MainActor
-private final class FakeAlerts: ProximityAlertScheduling {
-    var allowed = true
-    var scheduled: [Destination.ID: Destination] = [:]
-    var legacyCancelled = false
-    var scheduleCount = 0
-
-    var onRequest: () -> Void = {}
-    var onSchedule: () -> Void = {}
-
-    func requestPermission() async throws -> Bool {
-        onRequest()
-        return allowed
-    }
-    func isAllowed() async -> Bool { allowed }
-    func scheduledIDs() async -> Set<Destination.ID> { Set(scheduled.keys) }
-    func schedule(_ destination: Destination) async throws {
-        onSchedule()
-        scheduled[destination.id] = destination
-        scheduleCount += 1
-    }
-    func cancel(_ ids: Set<Destination.ID>) { ids.forEach { scheduled[$0] = nil } }
-    func cancelLegacyAlert() { legacyCancelled = true }
 }
